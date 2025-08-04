@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IT-SERVICES - Tutor Login</title>
+  <link rel="stylesheet" href="tutor-login.css">
+</head>
+<body>
+
+  <h2>IT-SERVICES - Tutor Login</h2>
+
+  <form (ngSubmit)="onLogin()" #loginForm="ngForm">
+    <label>Email:</label>
+    <input type="email" name="email" [(ngModel)]="loginData.email" required>
+
+    <label>Password:</label>
+    <input type="password" name="password" [(ngModel)]="loginData.password" required>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <div class="nav-links">
+    <a href="/tutor-signup">Tutor Signup</a>
+    <a href="/homepage">Home</a>
+  </div>
+
+</body>
+</html>
+
