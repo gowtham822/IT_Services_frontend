@@ -1,0 +1,37 @@
+<h2>Student Signup</h2>
+
+<form (ngSubmit)="onSubmit()" #signupForm="ngForm">
+  <label>
+    Name:
+    <input type="text" name="sName" [(ngModel)]="student.sName" required />
+  </label>
+  <br /><br />
+
+  <label>
+    Email:
+    <input type="email" name="sEmail" [(ngModel)]="student.sEmail" required />
+  </label>
+  <br /><br />
+
+  <label>
+    Password:
+    <input type="password" name="sPassword" [(ngModel)]="student.sPassword" required />
+  </label>
+  <br /><br />
+
+  <label>
+    Phone Number:
+    <input type="tel" name="sPhoneNumber" [(ngModel)]="student.sPhoneNumber" required />
+  </label>
+  <br /><br />
+
+  <label>
+    Course:
+    <input type="text" name="sCourse" [(ngModel)]="student.sCourse" required />
+  </label>
+  <br /><br />
+
+  <button type="submit" [disabled]="!signupForm.form.valid">Signup</button>
+</form>
+
+<p *ngIf="message">{{ message }}</p>
